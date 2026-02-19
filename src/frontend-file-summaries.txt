@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component managing page navigation state and routing between marketplace, project details, profiles, upload, admin panel, and chat pages with theme provider and toast notifications.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks managing all backend interactions with mock data for users, projects, interests, and chat threads, including CRUD operations and readiness score calculation.",
+  "frontend/src/components/Header.tsx": "Navigation header component with authentication controls, role-based navigation menu, and responsive design for marketplace, upload, admin, and profile access.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright information and attribution link to caffeine.ai with UTM tracking parameters.",
+  "frontend/src/pages/MarketplaceFeed.tsx": "Marketplace homepage displaying filterable project cards with genre, language, budget, and stage filters, featuring readiness scores and featured badges.",
+  "frontend/src/pages/ProjectDetail.tsx": "Detailed project view showing full synopsis, budget information, readiness score breakdown, creator profile preview, and express interest functionality.",
+  "frontend/src/pages/ProfilePage.tsx": "User profile page displaying avatar, role, location, bio, experience, portfolio link, and verification status with professional layout.",
+  "frontend/src/pages/UploadProject.tsx": "Project creation form for creators with fields for title, logline, language, genre, budget, script status, funding, team status, pitch deck upload, and live readiness score preview.",
+  "frontend/src/pages/AdminPanel.tsx": "Administrative dashboard with tabs for user verification management and project moderation with approve/revoke and delete capabilities.",
+  "frontend/src/pages/ChatPage.tsx": "Private messaging interface for creator-investor communication with message history, real-time chat, and user avatars.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining dark cinematic theme with deep blues and purples for professional film industry aesthetic."
+}

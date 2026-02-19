@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented functionality.",
+  "feature_evidence.json": "Empty feature evidence report with no documented features.",
+  "frontend-file-summaries.txt": "JSON metadata containing summaries of 11 frontend TypeScript/TSX files describing a film marketplace application with project management, chat, admin, and authentication features.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables defining light and dark theme color schemes using OKLCH color space for backgrounds, borders, charts, and sidebar components.",
+  "frontend/index.html": "HTML entry point for CineGrid India application with root div and module script reference to main.tsx.",
+  "frontend/src/App.tsx": "Root React component managing client-side routing between marketplace, project detail, profile, upload, admin, and chat pages with theme provider and toast notifications.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright and attribution link to caffeine.ai with UTM tracking parameters.",
+  "frontend/src/components/Header.tsx": "Navigation header with Internet Identity authentication, role-based menu for marketplace/upload/admin/profile access, and responsive design.",
+  "frontend/src/hooks/useActor.ts": "React Query hook creating and managing ICP backend actor instances with authentication support, automatically invalidating dependent queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication managing login state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks with mock data storage for users, projects, interests, and chat threads, including CRUD operations and readiness score calculation for film projects.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables for light and dark themes, defining color schemes using oklch color space for UI components like backgrounds, borders, buttons, and charts.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClient for data fetching and InternetIdentityProvider for authentication, rendering the main App component.",
+  "frontend/src/pages/AdminPanel.tsx": "Admin dashboard with tabs for user verification management and project moderation, allowing admins to toggle user verification status and delete projects with confirmation dialogs.",
+  "frontend/src/pages/ChatPage.tsx": "Chat interface displaying conversation between users about a project, with message history in a scrollable area and a form to send new messages.",
+  "frontend/src/pages/MarketplaceFeed.tsx": "Main marketplace view showing filterable grid of film projects with hero section and filter controls for genre, language, budget range, and script stage.",
+  "frontend/src/pages/ProfilePage.tsx": "User profile page displaying avatar, bio, role, location, experience, portfolio link, and verification status with badges and icons.",
+  "frontend/src/pages/ProjectDetail.tsx": "Detailed project view with hero banner, synopsis, project details, creator information, and action buttons for expressing interest or starting a chat (requires authentication).",
+  "frontend/src/pages/UploadProject.tsx": "React component providing a form for creators to upload new film projects with fields for title, logline, language, genre, budget, script status, funding, team attachment, and pitch deck. Calculates and displays a real-time readiness score based on project completeness factors.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration file defining custom color schemes using OKLCH color space, container settings, border radius variables, animations for accordions, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project state document describing CineGrid India, a mobile-first marketplace for Indian filmmakers with role-based access, project uploads with readiness scoring, filterable marketplace feed, messaging system, and admin moderation capabilities."
+}

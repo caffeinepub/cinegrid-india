@@ -1,0 +1,108 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-19T16:00:47.761Z",
+  "summary": "The BuildRequest titled 'Retry deployment to Internet Computer' has no specified requirements or acceptance criteria. The diff shows a complete implementation of a film marketplace application (CineGrid India) with extensive features including user authentication, project management, marketplace feeds, chat functionality, and admin panels. Since the BuildRequest provides no requirements, all implemented features constitute hallucinated features as they were not requested.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Complete film marketplace application (CineGrid India) with user authentication via Internet Identity",
+      "reason": "BuildRequest specifies no requirements; this entire application was not requested",
+      "evidence": [
+        "frontend/src/App.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/components/Header.tsx"
+      ]
+    },
+    {
+      "description": "Project marketplace feed with filtering by genre, language, budget, and stage",
+      "reason": "No marketplace or filtering features were requested in BuildRequest",
+      "evidence": [
+        "frontend/src/pages/MarketplaceFeed.tsx",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "Project detail pages with readiness scores and express interest functionality",
+      "reason": "No project detail or readiness scoring features were requested",
+      "evidence": [
+        "frontend/src/pages/ProjectDetail.tsx",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "User profile pages with verification status and portfolio links",
+      "reason": "No user profile features were requested in BuildRequest",
+      "evidence": [
+        "frontend/src/pages/ProfilePage.tsx"
+      ]
+    },
+    {
+      "description": "Project upload form with multiple fields and live readiness score preview",
+      "reason": "No project upload functionality was requested",
+      "evidence": [
+        "frontend/src/pages/UploadProject.tsx"
+      ]
+    },
+    {
+      "description": "Admin panel with user verification and project moderation capabilities",
+      "reason": "No admin functionality was requested in BuildRequest",
+      "evidence": [
+        "frontend/src/pages/AdminPanel.tsx"
+      ]
+    },
+    {
+      "description": "Private chat/messaging system between users",
+      "reason": "No chat or messaging features were requested",
+      "evidence": [
+        "frontend/src/pages/ChatPage.tsx"
+      ]
+    },
+    {
+      "description": "Complete UI component library with dark theme using OKLCH color system",
+      "reason": "No UI styling or theming requirements were specified",
+      "evidence": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ]
+    },
+    {
+      "description": "Mock data storage and management for users, projects, interests, and chats",
+      "reason": "No data management or mock data was requested",
+      "evidence": [
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "Empty Motoko actor backend file",
+      "reason": "No backend implementation was requested; file contains only empty actor declaration",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.95,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AdminPanel.tsx",
+    "frontend/src/pages/ChatPage.tsx",
+    "frontend/src/pages/MarketplaceFeed.tsx",
+    "frontend/src/pages/ProfilePage.tsx",
+    "frontend/src/pages/ProjectDetail.tsx",
+    "frontend/src/pages/UploadProject.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

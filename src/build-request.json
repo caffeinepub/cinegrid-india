@@ -1,0 +1,13 @@
+{
+  "kind": "build_request",
+  "title": "Retry deployment to Internet Computer",
+  "projectName": "CineGrid India",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [],
+  "nonGoals": [],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

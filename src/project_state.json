@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "CineGrid India - A professional mobile-first web marketplace connecting Indian filmmakers, producers, investors, and technicians through structured project listings with user roles, project uploads with readiness scoring, filterable marketplace feed, interest expression system, and basic admin panel",
+  "architectural_notes": [
+    "Mobile-first responsive design approach",
+    "Role-based access control with 4 user types: Creator, Producer, Investor, Technician",
+    "Structured project data model with readiness scoring algorithm",
+    "Private messaging system for interest expression between users",
+    "Admin moderation system for verification and spam management",
+    "File upload capability for pitch decks",
+    "Filter and search functionality for marketplace feed",
+    "Dark theme with cinematic professional aesthetic"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-user-authentication-system-with-four-role-options-on-signup-creator-producer-investor-and-technician-store-the-selected-role-with-each-user-account",
+      "title": "Implement user authentication system with four role options on signup: Creator, Producer, Investor, and Technician. Store the selected role with each user account.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-professional-profile-pages-for-all-users-displaying-name-location-bio-experience-portfolio-link-and-a-verification-badge-that-can-only-be-controlled-by-admins",
+      "title": "Create professional profile pages for all users displaying name, location, bio, experience, portfolio link, and a verification badge that can only be controlled by admins.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-project-upload-form-accessible-only-to-creators-with-fields-project-title-logline-max-300-words-language-genre-budget-range-dropdown-script-status-dropdown-with-options-concept-script-complete-pre-production-funding-required-numeric-input-team-attached-yes-no-radio-buttons-and-upload-pitch-deck-file-upload-placeholder",
+      "title": "Build project upload form accessible only to Creators with fields: Project Title, Logline (max 300 words), Language, Genre, Budget Range (dropdown), Script Status (dropdown with options: Concept, Script Complete, Pre-production), Funding Required (numeric input), Team Attached (Yes/No radio buttons), and Upload Pitch Deck (file upload placeholder).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-readiness-score-calculation-system-that-generates-a-percentage-score-after-project-submission-based-on-script-complete-status-25-points-team-attached-yes-25-points-budget-clarity-present-25-points-pitch-deck-uploaded-25-points-display-the-score-as-a-percentage-with-a-visual-progress-bar-on-project-cards-and-detail-pages",
+      "title": "Implement Readiness Score calculation system that generates a percentage score after project submission based on: Script Complete status (+25 points), Team Attached Yes (+25 points), Budget clarity present (+25 points), Pitch Deck uploaded (+25 points). Display the score as a percentage with a visual progress bar on project cards and detail pages.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-marketplace-feed-homepage-displaying-project-cards-with-title-genre-language-budget-readiness-score-badge-and-view-project-button-implement-filters-for-genre-language-budget-range-and-stage-that-update-the-displayed-projects-in-real-time",
+      "title": "Create marketplace feed homepage displaying project cards with: Title, Genre, Language, Budget, Readiness Score badge, and View Project button. Implement filters for Genre, Language, Budget range, and Stage that update the displayed projects in real-time.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-project-detail-page-showing-banner-image-placeholder-full-logline-budget-funding-gap-readiness-score-visual-creator-profile-preview-section-and-express-interest-button",
+      "title": "Build project detail page showing: banner image placeholder, full logline, budget, funding gap, readiness score visual, creator profile preview section, and Express Interest button.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-express-interest-system-where-producers-or-investors-can-click-express-interest-button-on-project-detail-pages-to-send-an-inquiry-notification-to-the-project-creator-and-automatically-create-a-simple-private-chat-thread-between-the-interested-party-and-the-creator",
+      "title": "Implement Express Interest system where Producers or Investors can click Express Interest button on project detail pages to send an inquiry notification to the project creator and automatically create a simple private chat thread between the interested party and the creator.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-basic-admin-panel-that-allows-administrators-to-approve-or-revoke-verification-badges-on-user-profiles-and-remove-spam-projects-from-the-marketplace",
+      "title": "Create basic admin panel that allows administrators to approve or revoke verification badges on user profiles and remove spam projects from the marketplace.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-dark-professional-theme-with-cinematic-aesthetic-throughout-the-application-using-minimal-ui-design-and-clean-typography-avoid-social-media-style-feeds-and-random-posting-features-the-design-should-emphasize-structured-professional-content-presentation-suitable-for-a-film-industry-marketplace",
+      "title": "Apply dark professional theme with cinematic aesthetic throughout the application using minimal UI design and clean typography. Avoid social media style feeds and random posting features. The design should emphasize structured, professional content presentation suitable for a film industry marketplace.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-monetization-placeholders-for-featured-project-badge-and-verified-badge-as-premium-offerings-these-should-be-visible-indicators-only-without-any-real-payment-integration-or-functional-premium-features-in-this-mvp-phase",
+      "title": "Display monetization placeholders for Featured Project badge and Verified badge as premium offerings. These should be visible indicators only without any real payment integration or functional premium features in this MVP phase.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "User role system with Creator, Producer, Investor, and Technician roles on signup",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Professional profile pages with name, location, bio, experience, portfolio link, and admin-controlled verification badge",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Project upload system for Creators with structured form including title, logline, language, genre, budget, script status, funding required, team status, and pitch deck upload",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Readiness score calculation system based on script completion, team attachment, budget clarity, and pitch deck with percentage display and progress bar",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Marketplace feed homepage with project cards showing title, genre, language, budget, readiness score, and filters for genre, language, budget range, and stage",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Project detail page with banner placeholder, full logline, budget, funding gap, readiness score visual, creator preview, and Express Interest button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Express Interest system allowing Producers/Investors to send inquiry notifications and create private chat threads with creators",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Basic admin panel for approving verification badges and removing spam projects",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Dark professional theme with cinematic aesthetic, minimal UI, and clean typography",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Monetization placeholders for Featured Project badge and Verified badge (display only, no payment integration)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "CineGrid India",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
